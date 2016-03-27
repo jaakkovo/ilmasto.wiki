@@ -11,7 +11,7 @@ Code is tested with LPC1549 Development board.
 Coding language: C/C++.
 
 Project contributors:
-Jaakko Voutilainen
-Taneli Liljasto
-Tom-Paul Tuomisto
+Jaakko Voutilainen,
+Taneli Liljasto,
+Tom-Paul Tuomisto,
 Heikki Rajamäki
